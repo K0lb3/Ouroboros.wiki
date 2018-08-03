@@ -9,6 +9,7 @@ in the end it will only be bot.py with a function and resources folder.
 * settings.py - contains constants for Bot.py and other functions
 
 ## Database_V2
+* /_converted1      - direct convertion without fixes and additions
 * /export           - output files / compiled databases for the bot
 * /Functions
 * /ParamFunctions   - convertion of the raw data
@@ -16,6 +17,6 @@ in the end it will only be bot.py with a function and resources folder.
 * /WIP              - ongoing work param functions
 * /resources           - resources
 
-* convertMaster.py   - converts the resources via paramfunctions and saved into export
+* convertMaster.py   - converts the resources via paramfunctions and saves the result in _converted1
 * DownloadFIles.py   - Downloads the latest resources
 * MainFunctions.py   - Functions which are used in multiple scripts
